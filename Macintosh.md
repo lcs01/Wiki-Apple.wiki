@@ -1,0 +1,2 @@
+Description
+Macintosh ou Mac est une série de différentes familles d'ordinateurs personnels conçus, développés, et vendus par Apple. Le premier Macintosh est lancé le 24 janvier 1984. Il constitue le premier succès commercial pour un ordinateur utilisant une souris et une interface graphique. Wikipédia
