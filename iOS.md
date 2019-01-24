@@ -1,0 +1,1 @@
+iOS, anciennement iPhone OS, est le système d'exploitation mobile développé par Apple pour plusieurs de ses appareils. Wikipédia
